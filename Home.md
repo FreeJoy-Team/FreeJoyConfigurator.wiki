@@ -35,8 +35,7 @@ Just download the [latest release](https://github.com/FreeJoy-Team/FreeJoy/relea
 * [Подключение кнопок](https://github.com/FreeJoy-Team/FreeJoyConfigurator/wiki/Подключение-кнопок)
 * [Подключение осей](https://github.com/FreeJoy-Team/FreeJoyConfigurator/wiki/Подключение-осей)
 * [Подключение светодиодов (в разработке)](https://github.com/FreeJoy-Team/FreeJoyConfigurator/wiki/Подключение-светодиодов)
-* [Загрузка и сохранение конфигурации](https://github.com/FreeJoy-Team/FreeJoyConfigurator/wiki/Загрузка-и-сохранение-конфигурации)
-* [Загрузчик прошивки](https://github.com/FreeJoy-Team/FreeJoyConfigurator/wiki/Загрузчик-прошивки)
+
 
 </details>
 
